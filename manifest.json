@@ -1,0 +1,25 @@
+{
+  "name": "정병 일지",
+  "short_name": "정병일지",
+  "description": "매일 한 칸씩, 패턴이 보일 때까지",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fef0f5",
+  "theme_color": "#d63b7a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
